@@ -39,9 +39,10 @@ spec:
             # 7d peak 6m (Prometheus, 2026-11-12). Was 100m, the most expensive
             # idle tenant on node-02, which needs ztunnel surge room (homelab#2137).
             cpu: 25m
+          # CPU limit removed 2026-12-08 (homelab#465, D-022). 14-day CPU p99
+          # 1m, max 6m.
           limits:
             memory: 512Mi
-            cpu: 500m
         securityContext:
           runAsNonRoot: true
           runAsUser: 1000
