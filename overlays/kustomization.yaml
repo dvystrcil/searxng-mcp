@@ -2,4 +2,4 @@ resources:
 - ../base
 images:
 - name: isokoliuk/mcp-searxng
-  newTag: 2.15.1
+  newTag: 2.16.0
